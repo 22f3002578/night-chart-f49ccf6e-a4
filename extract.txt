@@ -1,0 +1,4 @@
+1. Open the chart page; read the assignment ID from the page text.
+2. Extract the "points" JSON from the page script: each point has label, bucket and a base64 PNG image of the exact revenue.
+3. Decode each PNG to a file and read the digits (same image the tooltip shows on hover/click).
+4. Cross-check with bucket (about $5k per bucket). Write report.json.
